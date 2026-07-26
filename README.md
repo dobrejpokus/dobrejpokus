@@ -2,8 +2,8 @@
 {
   "name": "Petr Richter",
   "pronouns": "he/him",
-  "about": "A sadly happy enthusiast of technology and things that 18-year-old European boys like.",
-  "currentFocus": "development of 88BR.sbs",
+  "about": "I'm a full-stack developer of applications, games, and all sorts of other things",
+  "currentFocus": "self-development and self-improvement",
   "tryingToLearn": "Delphi",
   "skills": {
     "languages": ["JavaScript", "TypeScript", "Python", "C#"],
