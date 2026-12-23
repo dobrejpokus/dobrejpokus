@@ -1,22 +1,22 @@
 ```json
 {
   "name": "Petr Richter",
-  "pronouns": "he/him",
-  "about": "I'm a full-stack developer of applications, games, and all sorts of other things",
-  "currentFocus": "self-development and self-improvement",
-  "tryingToLearn": "Delphi",
+  "about": "Fullstack developer of web apps, games, and all sorts of other things",
+  "currentFocus": "dornatic.space",
+  "tryingToLearn": "Life",
   "skills": {
-    "languages": ["JavaScript", "TypeScript", "Python", "C#"],
-    "web": ["React", "Next.js", "Express", "HTML", "CSS", "Bootstrap"],
-    "mobile": ["Arduino", "Embedded C"],
-    "dbs": ["MongoDB", "MySQL"],
-    "tools": ["Git", "Docker", "VS Code"],
+    "languages": ["JavaScript", "TypeScript", "C", "C#", "Python", "Lua"],
+    "web": ["React", "Next.js", "Express", "HTML", "CSS", "Tailwind", "Bootstrap"],
+    "portable": ["STM32", "Arduino", "ESP32", "MicroPython", "Embedded C"],
+    "db": ["MongoDB", "SQL"],
+    "tools": ["Git", "Docker Container(s)", "VS Code"],
     "os": ["Ubuntu", "Windows"]
   },
   "letsConnect": {
-      "email": "pedrexik@gmail.com",
+      "email": "hi@dobrejpok.us",
       "discord": "@dobrypokus",
       "instagram": "@dobrypokus"
    },
    "web": "https://dobrejpok.us",
 }
+```
